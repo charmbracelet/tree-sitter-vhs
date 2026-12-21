@@ -64,7 +64,10 @@ Sleep 5s
 
 ## Integrations
 
-* [Neovim](https://github.com/nvim-treesitter/nvim-treesitter/blob/master/README.md#adding-parsers)
+* **Neovim:** Install the VHS parser with `:TSInstall vhs` in
+  [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter), then follow
+  its [highlighting setup](https://github.com/nvim-treesitter/nvim-treesitter/blob/main/README.md#highlighting)
+  for the `vhs` filetype.
 * [Emacs](https://github.com/emacs-tree-sitter/tree-sitter-langs)
 
 ## Feedback
